@@ -1,0 +1,23 @@
+# NiTi SMA Phase-Field Simulation Requirements
+# =============================================
+
+# Core FEniCS/DOLFINx
+fenics-dolfinx>=0.7.0
+# Note: Install via conda is recommended for FEniCS
+# conda install -c conda-forge fenics-dolfinx mpich petsc=*=complex*
+
+# Numerical computing
+numpy>=1.21.0
+
+# Parallel computing
+mpi4py>=3.1.0
+petsc4py>=3.18.0
+
+# Linear algebra solvers (optional, typically comes with PETSc)
+# mumps (installed via conda with PETSc)
+
+# Mesh generation
+gmsh>=4.11.0
+
+# Visualization (optional, for post-processing)
+matplotlib>=3.5.0
